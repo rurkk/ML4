@@ -1,0 +1,38 @@
+{
+  "participants": 10,
+  "labeled_minutes": 1055,
+  "labeled_recordings": 211,
+  "candidates": 62,
+  "final_model": "ContrastRidge",
+  "final_channels": "GB",
+  "final_alpha": 1,
+  "final_inner_subject_rmse": 0.874709440415339,
+  "best_fixed_model": "ContrastRidge",
+  "best_fixed_channels": "GB",
+  "bootstrap": {
+    "repetitions": 5000,
+    "subject_rmse_delta": {
+      "observed": -0.052932206114454594,
+      "low": -0.14386360179342564,
+      "high": 0.024781759677780773
+    },
+    "subject_mae_delta": {
+      "observed": -0.05480891723137006,
+      "low": -0.13009063834926873,
+      "high": 0.004590041743619418
+    }
+  },
+  "contrast_bootstrap": {
+    "repetitions": 5000,
+    "subject_rmse_delta": {
+      "observed": -0.052932206114454594,
+      "low": -0.14386360179342564,
+      "high": 0.024781759677780773
+    },
+    "subject_mae_delta": {
+      "observed": -0.05480891723137006,
+      "low": -0.13009063834926873,
+      "high": 0.004590041743619418
+    }
+  }
+}

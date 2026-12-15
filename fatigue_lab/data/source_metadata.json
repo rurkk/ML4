@@ -1,0 +1,246 @@
+{
+  "lecture": "https://drive.google.com/file/d/1VxsQMusT1FPBjM0MTWtGUlt7CnuvX4Jw/view",
+  "dataset": "https://drive.google.com/drive/folders/10zPHSi6ZgTNF1adbcWcVdEZkJr7yODR8",
+  "files": [
+    {
+      "title": "B_chunks_10.csv",
+      "id": "1X2npJECSGMHO8Ttzfib39HAs-d5qSpz4",
+      "size": 152928,
+      "url": "https://drive.google.com/file/d/1X2npJECSGMHO8Ttzfib39HAs-d5qSpz4/view?usp=drivesdk",
+      "sha256": "c1e98fc7e95a821405712a9ecb2c865c3d722bd6520c3fb312ca24d77532a6b6",
+      "path": "data/raw/B/B_chunks_10.csv"
+    },
+    {
+      "title": "B_chunks_11.csv",
+      "id": "1hmfZYZAT-VYhzm8fEQQq1kqTekei8SJK",
+      "size": 102051,
+      "url": "https://drive.google.com/file/d/1hmfZYZAT-VYhzm8fEQQq1kqTekei8SJK/view?usp=drivesdk",
+      "sha256": "81545f5d4124dd80e5b39d9c7b1ebc489170180d0e6ed54115909278b7322ca1",
+      "path": "data/raw/B/B_chunks_11.csv"
+    },
+    {
+      "title": "B_chunks_12.csv",
+      "id": "19Uq0Nw9YRfqkhqvhMN-OHsdJVS7ytamO",
+      "size": 95802,
+      "url": "https://drive.google.com/file/d/19Uq0Nw9YRfqkhqvhMN-OHsdJVS7ytamO/view?usp=drivesdk",
+      "sha256": "9dd00c226fae29c3aee3de3880cda1efbe880279b0f2cc5407b4c14217d6a356",
+      "path": "data/raw/B/B_chunks_12.csv"
+    },
+    {
+      "title": "B_chunks_3.csv",
+      "id": "1dxiWX7sTCooWCptpH1MlfSC9a7I3MEp2",
+      "size": 106306,
+      "url": "https://drive.google.com/file/d/1dxiWX7sTCooWCptpH1MlfSC9a7I3MEp2/view?usp=drivesdk",
+      "sha256": "77b750c590ccf223150829493eba1b6502dde08e1cac91c4962a84a9513ccd49",
+      "path": "data/raw/B/B_chunks_3.csv"
+    },
+    {
+      "title": "B_chunks_4.csv",
+      "id": "1Xk_YYANXCp-R76dik-vYJaF92iAyruQJ",
+      "size": 85098,
+      "url": "https://drive.google.com/file/d/1Xk_YYANXCp-R76dik-vYJaF92iAyruQJ/view?usp=drivesdk",
+      "sha256": "8e593173be74306f53552b1bf5e76b7df99305c4dc7de9f92d665fb6d6af3fc5",
+      "path": "data/raw/B/B_chunks_4.csv"
+    },
+    {
+      "title": "B_chunks_5.csv",
+      "id": "13yi9r5gqPC3YIGFGcc5Jy15T_Pu04_y1",
+      "size": 136680,
+      "url": "https://drive.google.com/file/d/13yi9r5gqPC3YIGFGcc5Jy15T_Pu04_y1/view?usp=drivesdk",
+      "sha256": "50439172e92730490ba71267beb855ad148ae626f2689179598050c3a0617e62",
+      "path": "data/raw/B/B_chunks_5.csv"
+    },
+    {
+      "title": "B_chunks_6.csv",
+      "id": "1RNGenmNED0IOeIBdeU5IEb8ivS17p8Y4",
+      "size": 137733,
+      "url": "https://drive.google.com/file/d/1RNGenmNED0IOeIBdeU5IEb8ivS17p8Y4/view?usp=drivesdk",
+      "sha256": "34fdafafd14bba5b1e5e83ffd50075518eef6061dd24ce06e60268616434bd19",
+      "path": "data/raw/B/B_chunks_6.csv"
+    },
+    {
+      "title": "B_chunks_7.csv",
+      "id": "1G41ieDLWyg0mByL39-CF6TNhFotIznFT",
+      "size": 141485,
+      "url": "https://drive.google.com/file/d/1G41ieDLWyg0mByL39-CF6TNhFotIznFT/view?usp=drivesdk",
+      "sha256": "4ed32bfec220d0fd9c9201f63f0e383e7ea87bfcac254aa8a152350e28161847",
+      "path": "data/raw/B/B_chunks_7.csv"
+    },
+    {
+      "title": "B_chunks_8.csv",
+      "id": "1g1w3wt9thT_DOf55N_8w6SoWc609EG2i",
+      "size": 109601,
+      "url": "https://drive.google.com/file/d/1g1w3wt9thT_DOf55N_8w6SoWc609EG2i/view?usp=drivesdk",
+      "sha256": "148a40d5acad3e279d6145f4b6b012d5cdb8c9087f61afdd38139158cd6f7789",
+      "path": "data/raw/B/B_chunks_8.csv"
+    },
+    {
+      "title": "B_chunks_9.csv",
+      "id": "1BsTEEcr9XX4bDixbyI7FXUptlYgGcPGk",
+      "size": 141863,
+      "url": "https://drive.google.com/file/d/1BsTEEcr9XX4bDixbyI7FXUptlYgGcPGk/view?usp=drivesdk",
+      "sha256": "8e5d754804da286c206130220eef39746051e710f467f70cda8d9f43745d976e",
+      "path": "data/raw/B/B_chunks_9.csv"
+    },
+    {
+      "title": "G_chunks_10.csv",
+      "id": "1MDvrFCNrn6M4QP0dPVIz1PgSXPrtlivU",
+      "size": 156808,
+      "url": "https://drive.google.com/file/d/1MDvrFCNrn6M4QP0dPVIz1PgSXPrtlivU/view?usp=drivesdk",
+      "sha256": "eb003405ab496a4744a565bfb94b1b6ea8ade5aaae6570c655d7fef89ba4491f",
+      "path": "data/raw/G/G_chunks_10.csv"
+    },
+    {
+      "title": "G_chunks_11.csv",
+      "id": "1UGlvm_XpFHi6Updvj7IY8yRZLoZyWAGs",
+      "size": 102140,
+      "url": "https://drive.google.com/file/d/1UGlvm_XpFHi6Updvj7IY8yRZLoZyWAGs/view?usp=drivesdk",
+      "sha256": "9745461d44c08695bfbeaaa14b083a8e70ffd21180f30ef434c71e24f8714be1",
+      "path": "data/raw/G/G_chunks_11.csv"
+    },
+    {
+      "title": "G_chunks_12.csv",
+      "id": "1fK_vX26hBX06nylOq3d4RVO0114Al4kz",
+      "size": 95795,
+      "url": "https://drive.google.com/file/d/1fK_vX26hBX06nylOq3d4RVO0114Al4kz/view?usp=drivesdk",
+      "sha256": "c76689d71393c0d2e167ceb1d152f2fcd02c1a18034131d2982a316e998ea505",
+      "path": "data/raw/G/G_chunks_12.csv"
+    },
+    {
+      "title": "G_chunks_3.csv",
+      "id": "1P-bhL155-VNQLZFv7ohDGHlONbO_byko",
+      "size": 106325,
+      "url": "https://drive.google.com/file/d/1P-bhL155-VNQLZFv7ohDGHlONbO_byko/view?usp=drivesdk",
+      "sha256": "4e4682d4d73b740219a1aee369894b35ba45712b418ea45470a1c26b9789df68",
+      "path": "data/raw/G/G_chunks_3.csv"
+    },
+    {
+      "title": "G_chunks_4.csv",
+      "id": "1BSRaG5K7MPc1s0j4TAvL1A2F3qzyLyn8",
+      "size": 84925,
+      "url": "https://drive.google.com/file/d/1BSRaG5K7MPc1s0j4TAvL1A2F3qzyLyn8/view?usp=drivesdk",
+      "sha256": "d9a2250e7d36afd326474ac42e725d61f5161bfd373779fae109d03ebad88f3f",
+      "path": "data/raw/G/G_chunks_4.csv"
+    },
+    {
+      "title": "G_chunks_5.csv",
+      "id": "1pCUYdMQDeVnaYu8nBKfYIJAMdtyuUdyD",
+      "size": 137104,
+      "url": "https://drive.google.com/file/d/1pCUYdMQDeVnaYu8nBKfYIJAMdtyuUdyD/view?usp=drivesdk",
+      "sha256": "8812bbc458214408c482f01c175bac2f90cb56ec1ad69e0e2c11d2527cc40d29",
+      "path": "data/raw/G/G_chunks_5.csv"
+    },
+    {
+      "title": "G_chunks_6.csv",
+      "id": "1Luq_NfLsTStmpc5fmmymov-BjxOlDw7u",
+      "size": 137677,
+      "url": "https://drive.google.com/file/d/1Luq_NfLsTStmpc5fmmymov-BjxOlDw7u/view?usp=drivesdk",
+      "sha256": "49b8436d94820a0870849e579d74e28cb2d23d3559532c285c55fac96cd118bb",
+      "path": "data/raw/G/G_chunks_6.csv"
+    },
+    {
+      "title": "G_chunks_7.csv",
+      "id": "1HTNFQnVkR4ddgsVFuRaODZ3SKh1QVpX5",
+      "size": 141200,
+      "url": "https://drive.google.com/file/d/1HTNFQnVkR4ddgsVFuRaODZ3SKh1QVpX5/view?usp=drivesdk",
+      "sha256": "640fa0955668bb6b17e18d734205152d49a6b70d1e2bada87e01d16554c1bba1",
+      "path": "data/raw/G/G_chunks_7.csv"
+    },
+    {
+      "title": "G_chunks_8.csv",
+      "id": "1yoPd9d_TEgd8uw1syre8wCrwikRjxzvm",
+      "size": 109377,
+      "url": "https://drive.google.com/file/d/1yoPd9d_TEgd8uw1syre8wCrwikRjxzvm/view?usp=drivesdk",
+      "sha256": "f488ca3624c3ea8207789ef6ccdc6aca404ca966bb603089c99f7e76b2ed02fa",
+      "path": "data/raw/G/G_chunks_8.csv"
+    },
+    {
+      "title": "G_chunks_9.csv",
+      "id": "1Ms6yfVs20p8okwFlwT-BKju_xKCoQnah",
+      "size": 141279,
+      "url": "https://drive.google.com/file/d/1Ms6yfVs20p8okwFlwT-BKju_xKCoQnah/view?usp=drivesdk",
+      "sha256": "c805b8889a5a73d43c98f3ade219ef647a04b7395e50f473650f9035a38851a1",
+      "path": "data/raw/G/G_chunks_9.csv"
+    },
+    {
+      "title": "R_chunks_10.csv",
+      "id": "1ZaCcQ1BKY96Ob5ORekqaO_kefTY589Pz",
+      "size": 158256,
+      "url": "https://drive.google.com/file/d/1ZaCcQ1BKY96Ob5ORekqaO_kefTY589Pz/view?usp=drivesdk",
+      "sha256": "f17b31381fd5daf38b485894f8ded36ef8e8006ebbcdba24b25f79698fae1fb9",
+      "path": "data/raw/R/R_chunks_10.csv"
+    },
+    {
+      "title": "R_chunks_11.csv",
+      "id": "1TinO04tV_0xtMJeO4-f9X00km_1MSLsl",
+      "size": 102100,
+      "url": "https://drive.google.com/file/d/1TinO04tV_0xtMJeO4-f9X00km_1MSLsl/view?usp=drivesdk",
+      "sha256": "bbc14016921c121cd0ad00b61a498201d11d4e8f5c0fcf9fb4596fbad4dc4ed7",
+      "path": "data/raw/R/R_chunks_11.csv"
+    },
+    {
+      "title": "R_chunks_12.csv",
+      "id": "1-NFxsTXmHzrB9S5p__cSvpJSlx89FMg8",
+      "size": 95887,
+      "url": "https://drive.google.com/file/d/1-NFxsTXmHzrB9S5p__cSvpJSlx89FMg8/view?usp=drivesdk",
+      "sha256": "78a3515c96bee36c9cfacb0e5ee2e64da01cc4b8e6a5d7861272c754108f3a6c",
+      "path": "data/raw/R/R_chunks_12.csv"
+    },
+    {
+      "title": "R_chunks_3.csv",
+      "id": "1v0GcrWHNkyhmiT2b6k9DCp6LWyO3ETI9",
+      "size": 106232,
+      "url": "https://drive.google.com/file/d/1v0GcrWHNkyhmiT2b6k9DCp6LWyO3ETI9/view?usp=drivesdk",
+      "sha256": "6d8d6a889c857d4a5b0de64ed16eb8ec5df9f16e7d36b98f95ed84ae3780df31",
+      "path": "data/raw/R/R_chunks_3.csv"
+    },
+    {
+      "title": "R_chunks_4.csv",
+      "id": "1QycLE6e-fahKwckQprAD0rrkD0kCMsxE",
+      "size": 86133,
+      "url": "https://drive.google.com/file/d/1QycLE6e-fahKwckQprAD0rrkD0kCMsxE/view?usp=drivesdk",
+      "sha256": "3b9d079133613139dce43a1185c57364632eee3363a6b74ccf12e6c6fd4379d8",
+      "path": "data/raw/R/R_chunks_4.csv"
+    },
+    {
+      "title": "R_chunks_5.csv",
+      "id": "1Q5F6E-jr2M6DGSS2g2NcsXBk4NN0b3dw",
+      "size": 139686,
+      "url": "https://drive.google.com/file/d/1Q5F6E-jr2M6DGSS2g2NcsXBk4NN0b3dw/view?usp=drivesdk",
+      "sha256": "f1f9851ca1e6a7ed168334995b63db52dd025973f94cbfdcec44c76f61589c57",
+      "path": "data/raw/R/R_chunks_5.csv"
+    },
+    {
+      "title": "R_chunks_6.csv",
+      "id": "1h6fcD0vbbTK3-REQB776Np08bOySkHAc",
+      "size": 138511,
+      "url": "https://drive.google.com/file/d/1h6fcD0vbbTK3-REQB776Np08bOySkHAc/view?usp=drivesdk",
+      "sha256": "80f6d35d89a1bffc8d403a23b5994e6b20d8f459cf6164a706aa704a7f9a2cb6",
+      "path": "data/raw/R/R_chunks_6.csv"
+    },
+    {
+      "title": "R_chunks_7.csv",
+      "id": "1GVcCS5q4eVs6S0TTrk7_pKJluLzYxnjm",
+      "size": 146004,
+      "url": "https://drive.google.com/file/d/1GVcCS5q4eVs6S0TTrk7_pKJluLzYxnjm/view?usp=drivesdk",
+      "sha256": "483581209ea0835ac90ed96e834d512b75b0711268deef377a98e4f2f0e37fbe",
+      "path": "data/raw/R/R_chunks_7.csv"
+    },
+    {
+      "title": "R_chunks_8.csv",
+      "id": "1JfmAP1M58qXktNd3nw_bJ6XNJSImT1YS",
+      "size": 109820,
+      "url": "https://drive.google.com/file/d/1JfmAP1M58qXktNd3nw_bJ6XNJSImT1YS/view?usp=drivesdk",
+      "sha256": "1d185ab645a51d5d5f1829ff42c04784afc09512cc37f0ba14c1c143b4d4ac52",
+      "path": "data/raw/R/R_chunks_8.csv"
+    },
+    {
+      "title": "R_chunks_9.csv",
+      "id": "1KPa7x8MmN8YLqHveiHB9wRBD5j8qGPO6",
+      "size": 143234,
+      "url": "https://drive.google.com/file/d/1KPa7x8MmN8YLqHveiHB9wRBD5j8qGPO6/view?usp=drivesdk",
+      "sha256": "768eecb479ef8cb173508fc5d28f91333d456691e6e5f2128d4cd3ea4fd321a8",
+      "path": "data/raw/R/R_chunks_9.csv"
+    }
+  ]
+}
